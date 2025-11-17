@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Isabelle DiNocco - Resume</title>
+    <style>
+        /* Base Styles & Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f5f5f5;
+            padding: 20px;
+        }
+
+        /* Layout */
+        .resume-container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            padding: 40px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            border-radius: 8px;
+        }
+
+        /* Header Section */
+        header {
+            text-align: center;
+            margin-bottom: 30px;
+            border-bottom: 2px solid #2c3e50;
+            padding-bottom: 20px;
+        }
+
+        .name {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: #2c3e50;
+            margin-bottom: 10px;
+        }
+
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 15px;
+            font-size: 0.95rem;
+            color: #555;
+        }
+
+        .contact-info a {
+            color: #3498db;
+            text-decoration: none;
+        }
+
+        .contact-info a:hover {
+            text-decoration: underline;
+        }
+
+        /* Section Styles */
+        section {
+            margin-bottom: 30px;
+        }
+
+        h2 {
+            color: #2c3e50;
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+            padding-bottom: 5px;
+            border-bottom: 1px solid #ecf0f1;
+        }
+
+        h3 {
+            color: #34495e;
+            font-size: 1.1rem;
+            margin-bottom: 5px;
+        }
+
+        /* Experience & Education Items */
+        .experience-item, .education-item, .project-item {
+            margin-bottom: 20px;
+        }
+
+        .job-header, .education-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            flex-wrap: wrap;
+            margin-bottom: 8px;
+        }
+
+        .company, .degree {
+            font-weight: 600;
+            color: #2c3e50;
+        }
+
+        .date {
+            color: #7f8c8d;
+            font-style: italic;
+        }
+
+        .location {
+            color: #7f8c8d;
+            width: 100%;
+            margin-top: 2px;
+        }
+
+        ul {
+            padding-left: 20px;
+            margin-top: 8px;
+        }
+
+        li {
+            margin-bottom: 5px;
+        }
+
+        /* Skills Section */
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+        }
+
+        .skills-column ul {
+            list-style-type: none;
+            padding-left: 0;
+        }
+
+        .skills-column li {
+            padding-left: 20px;
+            position: relative;
+        }
+
+        .skills-column li:before {
+            content: "•";
+            color: #3498db;
+            position: absolute;
+            left: 0;
+        }
+
+        /* Courses Section */
+        .courses {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .course-tag {
+            background: #ecf0f1;
+            padding: 4px 10px;
+            border-radius: 4px;
+            font-size: 0.9rem;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .resume-container {
+                padding: 20px;
+            }
+            
+            .name {
+                font-size: 2rem;
+            }
+            
+            .contact-info {
+                flex-direction: column;
+                gap: 5px;
+            }
+            
+            .job-header, .education-header {
+                flex-direction: column;
+            }
+            
+            .date {
+                margin-top: 3px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            body {
+                padding: 10px;
+            }
+            
+            .resume-container {
+                padding: 15px;
+            }
+            
+            .name {
+                font-size: 1.8rem;
+            }
+            
+            h2 {
+                font-size: 1.3rem;
+            }
+        }
+
+        /* Print Styles */
+        @media print {
+            body {
+                background: white;
+                padding: 0;
+            }
+            
+            .resume-container {
+                box-shadow: none;
+                padding: 0;
+            }
+            
+            .contact-info a {
+                color: #333;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="resume-container">
+        <!-- Header with Name and Contact Info -->
+        <header>
+            <h1 class="name">Isabelle DiNocco</h1>
+            <div class="contact-info">
+                <span>Ipswich, MA</span>
+                <span>(978) 380-3771</span>
+                <a href="mailto:idinocco4@gmail.com">idinocco4@gmail.com</a>
+                <a href="https://www.linkedin.com/in/isabelle-dinocco" target="_blank">LinkedIn</a>
+            </div>
+        </header>
+
+        <main>
+            <!-- Experience Section -->
+            <section id="experience">
+                <h2>Experience</h2>
+                
+                <div class="experience-item">
+                    <div class="job-header">
+                        <h3 class="company">SOLIDWORKS User Advocacy & Community Specialist</h3>
+                        <span class="date">August 2024 - Present</span>
+                    </div>
+                    <div class="location">Dassault Systemes</div>
+                    <ul>
+                        <li>Support 4 programs: SOLIDWORKS User Group Network, Champions Program, Influencer Program, and Sponsorship Program</li>
+                        <li>Increased SWUGN groups by 50%</li>
+                        <li>Plan and market events such as the PDM event, SLUGME 9, the SOLIDWORKS preview event, and 3DEXPERIENCE World</li>
+                        <li>Assisted in the promotion of the SLUGME video that received 4.3K views</li>
+                        <li>Manage Champion Program posts on the SOLIDWORKS Instagram that achieves a 35K average reach per post</li>
+                    </ul>
+                </div>
+                
+                <div class="experience-item">
+                    <div class="job-header">
+                        <h3 class="company">ENOVIA User Advocacy Marketing Intern</h3>
+                        <span class="date">January 2024 - August 2024</span>
+                    </div>
+                    <div class="location">Dassault Systemes ENOVIA</div>
+                    <ul>
+                        <li>Contributed to crafting the executive keynote script and PowerPoint presentation for the 2024 ENOVIA 3DEXPERIENCE User Conference</li>
+                        <li>Support ENOVIA's Champions Program by managing metrics, producing virtual meeting replays, and creating a new quarterly newsletter</li>
+                        <li>Contributed to the ENOVIA User Community refresh project, including developing a new welcome video</li>
+                        <li>Completed competitive research and sample YouTube shorts as core elements of our proposal to start a new YouTube Shorts initiative</li>
+                    </ul>
+                </div>
+                
+                <div class="experience-item">
+                    <div class="job-header">
+                        <h3 class="company">Social Media Marketing Intern</h3>
+                        <span class="date">August 2023 - December 2023</span>
+                    </div>
+                    <div class="location">Engage Media</div>
+                    <ul>
+                        <li>Responsible for brainstorming and presenting new social media concepts for clients</li>
+                        <li>Creation of social media campaigns and video content</li>
+                        <li>Produced most viewed video with 15.1k views</li>
+                    </ul>
+                </div>
+                
+                <div class="experience-item">
+                    <div class="job-header">
+                        <h3 class="company">Video Editor</h3>
+                        <span class="date">June 2016 - September 2020</span>
+                    </div>
+                    <div class="location">ICAM (non-profit)</div>
+                    <ul>
+                        <li>Created videos for the town's local cable station that aided in the adoption of animals at local shelters</li>
+                        <li>Collaborated with the town hall to provide videos of town meetings</li>
+                        <li>Advertised events over the town's local cable station</li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- Education Section -->
+            <section id="education">
+                <h2>Education</h2>
+                <div class="education-item">
+                    <div class="education-header">
+                        <h3 class="degree">BSBA, Global Marketing</h3>
+                        <span class="date">September 2020 - May 2024</span>
+                    </div>
+                    <div class="location">Suffolk University</div>
+                    <p>Minor: Entrepreneurship | GPA: 3.84</p>
+                    <p>Honors: Dean's Scholarship, Gleason Archer Scholarship, Trustee Scholarship, Suffolk Tuition Promise</p>
+                </div>
+            </section>
+
+            <!-- Skills Section -->
+            <section id="skills">
+                <h2>Skills and Abilities</h2>
+                <div class="skills-grid">
+                    <div class="skills-column">
+                        <ul>
+                            <li>Adobe Premiere Pro & Adobe Lightroom</li>
+                            <li>Microsoft Applications (PowerPoint/Excel/Docs)</li>
+                            <li>Knowledge of After Effects & Photoshop</li>
+                        </ul>
+                    </div>
+                    <div class="skills-column">
+                        <ul>
+                            <li>Canva</li>
+                            <li>Qualtrics</li>
+                            <li>3DEXPERIENCE platform, including project planner</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Courses Section -->
+            <section id="courses">
+                <h2>Key Academic Courses</h2>
+                <div class="courses">
+                    <span class="course-tag">Accounting I and II</span>
+                    <span class="course-tag">Business Research Methods</span>
+                    <span class="course-tag">Public Health</span>
+                    <span class="course-tag">Data and Decision Analysis</span>
+                    <span class="course-tag">Finance</span>
+                    <span class="course-tag">Micro/Macroeconomics</span>
+                    <span class="course-tag">Marketing Analytics</span>
+                    <span class="course-tag">Negotiations</span>
+                </div>
+            </section>
+
+            <!-- Projects Section -->
+            <section id="projects">
+                <h2>Key Academic Projects</h2>
+                <div class="project-item">
+                    <h3>Liberty Mutual vs. Gen-Z</h3>
+                    <ul>
+                        <li>Provided research based on a self-made Qualtrics survey involving 150 Gen-Z, 5 interviews, and secondary research to understand the emerging needs, values, attitudes, and behaviors of Gen-Z around insurance</li>
+                        <li>Used Excel to create graphs from the data that aided in providing 3 recommendations to our client within a 51-page qualitative report summarizing key findings</li>
+                    </ul>
+                </div>
+            </section>
+        </main>
+    </div>
+</body>
+</html>
